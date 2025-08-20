@@ -1,0 +1,106 @@
+:root {
+  --primary-color: #0A2647;
+  --secondary-color: #2C74B3;
+  --accent-color: #14C38E;
+  --accent-hover-color: #0E8E6A;
+  --bg-color: #F8F9FA;
+  --text-color: #343a40;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+.navbar {
+  background-color: var(--primary-color);
+  padding: 0.8rem 1rem;
+}
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+.navbar-brand i {
+  color: var(--accent-color);
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.card-header {
+  background-color: #fff;
+  border-bottom: 1px solid #dee2e6;
+  padding: 0;
+}
+
+.nav-tabs {
+  border-bottom: none;
+}
+.nav-tabs .nav-link {
+  color: var(--secondary-color);
+  font-weight: 500;
+  border: none;
+  padding: 1rem 1.5rem;
+  transition: background-color 0.2s ease;
+}
+.nav-tabs .nav-link.active {
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  border-bottom: 3px solid var(--accent-color);
+}
+.nav-tabs .nav-link:hover {
+  background-color: #f1f3f5;
+}
+
+form {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.form-label {
+  font-weight: 500;
+}
+.form-control:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 0.2rem rgba(20,195,142,0.25);
+}
+
+.btn-primary {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  font-weight: 600;
+  padding: 0.6rem 1rem;
+}
+.btn-primary:hover {
+  background-color: var(--accent-hover-color);
+  border-color: var(--accent-hover-color);
+}
+
+.modal-header {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+.modal-title {
+  font-weight: 600;
+}
+.modal-content {
+  border-radius: 12px;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid var(--primary-color);
+  border-bottom-color: var(--accent-color);
+  border-radius: 50%;
+  display: inline-block;
+  animation: rotation 1s linear infinite;
+}
+@keyframes rotation {
+  to { transform: rotate(360deg); }
+}
